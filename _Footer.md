@@ -1,3 +1,0 @@
-
-***
-Jannik Boeppli & Andrin Klarer
