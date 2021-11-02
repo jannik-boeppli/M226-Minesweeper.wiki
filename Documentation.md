@@ -4,4 +4,4 @@ After thinking about a good project, we remembered that we used to play Mineswee
 
 Coding started with creating a grid in the background which contains different fields. A field could be empty, bomb, or a field that's surrounded by bombs.
 After that we created the display to get some graphical output, we were also trying to make it responsive. 
-With time we added more and more things to our Game. We also added two new grids, one grid contains the fields that could be revealed and the other grid is consisting of the fields with flags.
+With time we added more and more things to our Game. We also added two new grids, one grid saves if a field is hidden or revealed, the second grid saves if fields have a flag on them.
