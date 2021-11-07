@@ -48,4 +48,4 @@ The click will be ignored.
 
 
 ## Design choice
-We chose our color design to resemble minesweeper on [google] (https://www.google.com/search?q=minesweeper&ie=UTF-8&oe=UTF-8), but we changed the font to match our game.
+We chose our color design to resemble minesweeper on [google](https://www.google.com/search?q=minesweeper&ie=UTF-8&oe=UTF-8), but we changed the font to match our game.
