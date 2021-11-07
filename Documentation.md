@@ -8,34 +8,42 @@ The coding started by creating a grid in the background that contains the field 
 ## Use cases
 ### Case 1:  
 **Left click on a not revealed or blocked field**
+
 The field gets revealed, if there is a bomb is beneath the field the game is over else the field is revealed. If the field has no bombs around, all fields get revealed until there are bombs around the other fields.  
 
 ### Case 2: 
 **Right click on a not revealed or blocked field**
+
 The Field gets an indication, which stands for a bomb beneath this field.  
 
 ### Case 3: 
 **Left click on a revealed or blocked field**
+
 The click will be ignored. 
 
 ### Case 4:  
 **Right clicking on a blocked field**
+
 The flag on the button will be removed.  
 
 ### Case 5: 
 **Right click on a revealed field**
+
 The click will be ignored. 
 
 ### Case 6:  
 **Middle click on a not revealed or blocked field**
+
 The click will be ignored. 
 
 ### Case 7: 
 **Middle click on a revealed field**
+
 If the field has the same number of flags around the field as numbers all fields around this field will be revealed. If a revealed field is a bomb the game is over. If there is a field around this field, which has no bomb around this field all fields around the empty field get revealed.  
 
 ### Case 8:
 **Middle click on a blocked field**
+
 The click will be ignored. 
 
 
